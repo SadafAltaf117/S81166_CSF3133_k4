@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- Link external CSS file -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed vertical left navigation bar -->
+  <nav class="sidenav" aria-label="Club sections">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main page content shifted right so fixed sidebar does not overlap -->
+  <main class="content-wrap">
+    <!-- Full-width banner image with centered semi-transparent overlay -->
+    <header class="hero-banner">
+      <img src="fit-banner.jpg" alt="KampusFit group fitness session">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stronger routines, healthier campus days.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section id="about" class="section-box">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student-run fitness community focused on strength training,
+        cardio stamina, and supportive group workouts after classes.
+      </p>
+    </section>
+
+    <!-- Coach profile card section -->
+    <section id="coach" class="section-box">
+      <h2>Meet the Coach</h2>
+      <article class="profile-card">
+        <img src="coach.jpg" alt="Coach Tariq Hassan" class="coach-avatar">
+        <h3>Tariq Hassan</h3>
+        <p class="coach-role">Head Strength &amp; Conditioning Coach</p>
+        <p class="coach-bio">
+          Certified fitness instructor helping university students build safe form,
+          consistent habits, and everyday energy.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <button type="button" id="contact-coach-btn">Contact</button>
+        <p id="coach-contact-info" class="contact-note"></p>
+      </article>
+    </section>
+
+    <!-- Sign-up form placed over a background image -->
+    <section id="join" class="join-section">
+      <div class="join-bg">
+        <div class="form-card">
+          <h2>Join KampusFit</h2>
+
+          <!-- Dynamic progress bar above the form -->
+          <div class="progress-wrapper">
+            <div class="progress-track">
+              <div id="form-progress-bar" class="progress-fill">0%</div>
+            </div>
+            <p id="form-status-text" class="progress-status"></p>
+          </div>
+
+                   <form id="membership-form">
+            <div class="field-group">
+              <label for="full-name">Name</label>
+              <input type="text" id="full-name" name="fullName" class="track-field"
+                     pattern="[A-Za-z\s]{2,}"
+                     title="Please enter letters and spaces only (at least 2 characters)."
+                     required>
+            </div>
+
+            <div class="field-group">
+  <label for="email">E-mail</label>
+  <input type="email" id="email" name="email" class="track-field" required>
+</div>
+
+
+            <div class="field-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="track-field"
+                     pattern="[0-9]{10,12}"
+                     title="Please enter 10 to 12 digits only (e.g. 0123456789)."
+                     required>
+            </div>
+
+            <div class="field-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" class="track-field" required>
+                <option value="">-- Select an activity --</option>
+                <option value="Strength Training">Strength Training</option>
+                <option value="Cardio &amp; Conditioning">Cardio &amp; Conditioning</option>
+                <option value="Core &amp; Mobility">Core &amp; Mobility</option>
+              </select>
+            </div>
+
+            <button type="submit" id="submit-btn">Submit</button>
+            <p id="form-submit-msg" class="submit-msg"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Link external JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

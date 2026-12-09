@@ -1,0 +1,145 @@
+/* Smooth scrolling across the page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+/* Fixed vertical side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100%;
+  background-color: #1b4332;
+  padding-top: 24px;
+  box-sizing: border-box;
+}
+
+.sidenav a {
+  display: block;
+  padding: 12px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.sidenav a:hover {
+  background-color: #40916c;
+  color: #ffffff;
+}
+
+/* Offset content so it is not covered by fixed sidebar */
+.main-content {
+  margin-left: 180px;
+  padding: 20px;
+}
+
+/* Banner container and semi-transparent centered text */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin: 0;
+  text-align: center;
+}
+
+/* Slideshow images */
+.slideshow--section{
+  max-width:700px;
+  margin:20px auto;
+}
+.slide {
+display: none;
+text-align: center;
+}
+
+.slide img{
+  max-width: 100%;
+  width:auto;
+  max-height: 320px;
+  height: auto;
+  object-fit: contain;
+  display: inline-block;
+border-radius: 6px;
+}
+
+/* Progress bar styling */
+.progress-container {
+  background: #e0e0e0;
+  height: 24px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #4caf50;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  height: 100%;
+  width: 0%;
+  transition: width 0.25s ease;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Collapsible FAQ items */
+.collapsible {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background-color: #d8f3dc;
+  border: 1px solid #b7e4c7;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.collapsible:hover {
+  background-color: #b7e4c7;
+}
+
+.content {
+  display: none;
+  padding: 12px;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+  border-top: none;
+}
